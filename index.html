@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Linkhubim</title>
+    <meta name="description" content="Mening barcha ijtimoiy tarmoqlarim bitta joyda">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Orqa fon elementlari -->
+    <canvas id="galaxy-canvas"></canvas>
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <div class="container" id="glass-card">
+        <!-- Profil rasmi -->
+        <div class="profile-wrapper">
+            <div class="profile-glow"></div>
+            <img src="avatar.png" alt="Profil rasmi" class="profile-img" id="profile-image">
+        </div>
+        
+        <!-- Ism va Bio -->
+        <h1 class="profile-name">Shohjahon Omonjanov</h1>
+        <p class="profile-bio">Dasturchi va Dizayner<br>Barcha ijtimoiy tarmoqlarim quyida.</p>
+        
+        <!-- Havolalar qutisi -->
+        <div class="links-container">
+            <!-- Instagram -->
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="link-btn instagram">
+                <div class="btn-bg"></div>
+                <div class="btn-content">
+                    <div class="icon-wrapper"><i class="fa-brands fa-instagram"></i></div>
+                    <span class="btn-text">Instagram</span>
+                    <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                </div>
+            </a>
+            
+            <!-- Telegram -->
+            <a href="https://t.me/" target="_blank" rel="noopener noreferrer" class="link-btn telegram">
+                <div class="btn-bg"></div>
+                <div class="btn-content">
+                    <div class="icon-wrapper"><i class="fa-brands fa-telegram"></i></div>
+                    <span class="btn-text">Telegram</span>
+                    <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                </div>
+            </a>
+            
+            <!-- LinkedIn -->
+            <a href="https://linkedin.com/in/" target="_blank" rel="noopener noreferrer" class="link-btn linkedin">
+                <div class="btn-bg"></div>
+                <div class="btn-content">
+                    <div class="icon-wrapper"><i class="fa-brands fa-linkedin-in"></i></div>
+                    <span class="btn-text">LinkedIn</span>
+                    <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                </div>
+            </a>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 Barcha huquqlar himoyalangan.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
